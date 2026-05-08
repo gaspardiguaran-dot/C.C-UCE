@@ -11,7 +11,7 @@ This folder contains my academic progress in the **Introduction to Programming**
 *   **Arrays:** Handling lists and basic data collections.
 
 ### 🛠️ Languages Used
-*   C / C++ (ou a linguagem que você estiver usando, ex: Python/Java)
+*   JavaCripts and css+html
 
 ### 🚀 Goal
 The main objective is to build a solid foundation to tackle more complex subjects like Data Structures and Object-Oriented Programming in the future.# C.C-UCE
